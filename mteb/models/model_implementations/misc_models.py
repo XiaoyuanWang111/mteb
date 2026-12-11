@@ -9,6 +9,7 @@ from .bge_models import bge_training_data
 from .e5_models import E5_TRAINING_DATA
 from .e5_models import model_prompts as e5_prompts
 from .sentence_transformers_models import sent_trf_training_dataset
+from .sgpt_models import SGPT_CITATION
 
 # https://huggingface.co/sdadas/mmlw-roberta-base#usage-sentence-transformers
 mmlw_roberta_prompts = {
@@ -1734,12 +1735,7 @@ bigscience__sgpt_bloom_7b1_msmarco = ModelMeta(
     training_datasets=None,
     adapted_from="/gpfsscratch/rech/six/commun/commun/experiments/muennighoff/bloomckpt/6b3/bloom-7b1",
     superseded_by=None,
-    citation="""@article{muennighoff_sgpt_2022,
-  title={SGPT: GPT Sentence Embeddings for Semantic Search},
-  author={Muennighoff, Niklas},
-  journal={arXiv preprint arXiv:2202.08904},
-  year={2022}
-}""",
+    citation=SGPT_CITATION,
 )
 aari1995__german_semantic_sts_v2 = ModelMeta(
     name="aari1995/German_Semantic_STS_V2",
